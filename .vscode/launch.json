@@ -1,0 +1,16 @@
+{
+  "name": "Debug Playwright beforeAll",
+  "type": "node",
+  "request": "launch",
+  "runtimeExecutable": "npx",
+  "runtimeArgs": [
+    "playwright",
+    "test",
+    "tests/WebAPIPlaceOrderPart1.spec.js",
+    "--workers=1"
+  ],
+  "env": {
+    "NODE_OPTIONS": "--inspect-brk"
+  },
+  "console": "integratedTerminal"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "playwrightautomation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test tests/WebAPIPlaceOrderPart1.spec.js --headed --reporter=line,allure-playwright",
+    "test:debug": "node --inspect-brk node_modules/@playwright/test/cli.js test tests/WebAPIPlaceOrderPart1.spec.js",
+    "clean-results": "powershell Remove-Item -Recurse -Force allure-results -ErrorAction SilentlyContinue",
+    "allure-generate-report": "allure generate ./allure-results -o ./allure-report --clean",
+    "allure-open": "allure open ./allure-report",
+    "regression": "npx playwright test",
+    "webTests": "npx playwright test --grep @web",
+    "APITests": "npx playwright test --grep @API",
+    "cucumberRegression": "npx cucumber-js --tags \"@Regression\" --parallel 2 --retry 1 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@azure/identity": "^4.13.1",
+    "@azure/playwright": "^1.1.5",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "allure-commandline": "^2.41.0",
+    "allure-playwright": "^3.8.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "exceljs": "^4.4.0"
+  }
+}

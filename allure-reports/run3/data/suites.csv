@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9152","Client App login test using parametrization for product ZARA COAT 3","","2026-05-16","passed","2026-05-16","","ClientAppPO.spec.js","",""
+"","3314","Client App Login","","2026-05-16","passed","2026-05-16","","ClientApp.spec.js","",""
+"","50339","E2E Automation of Event Booking","","2026-05-16","broken","2026-05-16","","FullBookingFlowwithEventCreation.spec.js","",""
+"","6047","Client App login test using fixturesZARA COAT 3","","2026-05-16","passed","2026-05-16","","ClientAppPO.spec.js","",""
+"","5753","Client App login test using parametrization for product ADIDAS ORIGINAL","","2026-05-16","passed","2026-05-16","","ClientAppPO.spec.js","",""
+"","6483","Client App login test using fixturesADIDAS ORIGINAL","","2026-05-16","passed","2026-05-16","","ClientAppPO.spec.js","",""
+"","10876","ecommerce website E2E Automation","","2026-05-16","passed","2026-05-16","","ClientApp.spec.js","",""

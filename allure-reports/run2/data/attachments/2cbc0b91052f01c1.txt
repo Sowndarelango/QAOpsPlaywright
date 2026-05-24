@@ -1,0 +1,8 @@
+[ 'ZARA COAT 3$ 11500 View Add To Cart' ]
+[ 'My CartContinue Shopping' ]
+[
+  ' Payment Method Credit CardPaypalSEPAInvoicePersonal Information Credit Card Number Expiry Date 01020304050607080910111201020304050607080910111213141516171819202122232425262728293031CVV Code ?Name on Card Apply Coupon   Apply Coupon Shipping Information dhonisowndar@gmail.com'
+]
+dhonisowndar@gmail.com
+locator('.ta-results').locator('button').filter({ hasText: /\bIndia$/ })
+ | 6a088f69965c23b43b1f1c10 | 
